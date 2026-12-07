@@ -37,6 +37,7 @@
 ###   5.	Wait until the nozzle & bed plate comes into the required temperature.
 ###   6.	Close the doors of the 3d printer.
 ###   7.	Open the file from the USB storage and select the Print option.
+###   8. This experiment is done using virtual lab
 
 ## Output:
 <img width="1529" height="836" alt="WhatsApp Image 2026-12-06 at 11 09 01 PM" src="https://github.com/user-attachments/assets/89049a7c-585c-4906-ab2b-5ffd7177dee8" />
